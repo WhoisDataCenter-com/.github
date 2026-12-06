@@ -1,6 +1,10 @@
 # WHOIS Data Center
 
-WHOIS, newly registered domains (NRD), reverse lookup and domain intelligence APIs.
+WhoisDataCenter (WDC) is a global domain intelligence and cybersecurity data provider. We provide WHOIS databases, historical WHOIS records, newly registered domains, domain monitoring, DNS intelligence and API solutions.
+
+Our data helps cybersecurity companies, researchers, businesses and developers detect online threats, investigate domain ownership, prevent fraud and make better business decisions.
+
+WhoisDataCenter is a product of AllHeart Web Inc., Canada.
 
 [Website](https://whoisdatacenter.com) · [API docs](https://whoisdatacenter.com/api-documentation/) · [Sign up](https://app.whoisdatacenter.com/sign-up)
 
